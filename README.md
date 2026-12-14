@@ -76,6 +76,28 @@ An evolving Codex-native engineering toolkit for design-aware UI implementation.
 
 **Focus:** Codex · Agent Skills · Design Systems · DTCG Tokens · Accessibility · UI Quality Gates
 
+
+### [Blender Codex Lab](https://github.com/devotionn/blender-codex-lab)
+
+A reproducible experiment in connecting an AI coding agent to a real desktop application through MCP.
+
+- Connects Codex, an MCP server, the Blender MCP add-on, and Blender's Python API.
+- Uses reusable scripts to inspect a scene, build a test scene, render it, and verify the result.
+- Documents the local execution boundary, setup, troubleshooting, and repeatable workflow.
+
+**Focus:** MCP · Codex · Python · Blender Python API · Tool Integration
+
+### [Stock Helper Cloud](https://github.com/devotionn/Stock-Helper-cloud)
+
+A full-stack, cloud-ready AI application with a separated frontend, serverless API, and managed data layer.
+
+- Built with Vue 3, TypeScript, Vite, Pinia, and TanStack Query.
+- Uses Supabase for authentication, PostgreSQL, Row Level Security, and private storage.
+- Uses Vercel Functions for server-side authentication and OpenAI-compatible AI requests.
+- Includes type checks, production builds, deployment configuration, and migration workflows.
+
+**Focus:** TypeScript · Vue 3 · Supabase · PostgreSQL · Vercel Functions · AI API Integration
+
 ---
 
 ## Engineering Focus
