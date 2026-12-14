@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">Devotion — AI Engineering</title>
+  <desc id="desc">A dark technical banner for an AI engineer and forward deployed engineer portfolio.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/>
+      <stop offset="0.55" stop-color="#111b32"/>
+      <stop offset="1" stop-color="#101827"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#67e8f9"/>
+      <stop offset="0.5" stop-color="#60a5fa"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#3b82f6" stop-opacity=".25"/>
+      <stop offset="1" stop-color="#3b82f6" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#94a3b8" stroke-opacity=".10" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="320" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="22" fill="url(#grid)"/>
+  <ellipse cx="970" cy="120" rx="330" ry="260" fill="url(#glow)"/>
+  <g fill="none" stroke="url(#accent)" stroke-opacity=".45" stroke-width="1.5">
+    <path d="M770 70H920L990 140H1130"/>
+    <path d="M820 245H930L1010 165H1160"/>
+    <path d="M920 70L1010 160L1090 80"/>
+    <circle cx="920" cy="70" r="5" fill="#67e8f9" stroke="none"/>
+    <circle cx="990" cy="140" r="5" fill="#60a5fa" stroke="none"/>
+    <circle cx="1010" cy="165" r="5" fill="#a78bfa" stroke="none"/>
+    <circle cx="930" cy="245" r="5" fill="#67e8f9" stroke="none"/>
+    <circle cx="1090" cy="80" r="5" fill="#a78bfa" stroke="none"/>
+  </g>
+  <g font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif">
+    <text x="76" y="92" fill="#94a3b8" font-size="15" letter-spacing="5" font-weight="600">ENGINEERING PORTFOLIO</text>
+    <text x="72" y="176" fill="#f8fafc" font-size="72" font-weight="750" letter-spacing="-2">DEVOTION</text>
+    <rect x="76" y="202" width="90" height="4" rx="2" fill="url(#accent)"/>
+    <text x="76" y="248" fill="#cbd5e1" font-size="22" font-weight="500">AI ENGINEERING  ·  FORWARD DEPLOYED ENGINEERING</text>
+    <text x="76" y="282" fill="#94a3b8" font-size="15" letter-spacing="1">Building reliable AI-native systems and enterprise automation.</text>
+  </g>
+</svg>
