@@ -98,6 +98,13 @@ A full-stack, cloud-ready AI application with a separated frontend, serverless A
 
 **Focus:** TypeScript · Vue 3 · Supabase · PostgreSQL · Vercel Functions · AI API Integration
 
+
+### [Codex Brand & Visual Design Skills](https://github.com/devotionn/codex-brand-visual-design-skills)
+
+A Codex-native skill suite for commercial visual design workflows, including brand identity, brochures, key visuals, art direction, AI image prompting, design review, and print-production handoff.
+
+**Status:** v0.1.0-dev — an early usable baseline focused on repeatable workflows and quality gates.
+
 ---
 
 ## Engineering Focus
